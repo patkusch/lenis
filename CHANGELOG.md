@@ -2,6 +2,10 @@
 
 What changed and when, newest first. This project does not have numbered releases, so the entries are grouped by month.
 
+## 2026-12
+
+- Packages updated within their current ranges, including puppeteer 25.19.
+
 ## 2026-10
 
 - Dependencies updated within their allowed ranges (puppeteer, vite, source-map-js). Declared the Node version the tests run on.
